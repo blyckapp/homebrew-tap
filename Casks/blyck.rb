@@ -1,9 +1,9 @@
 cask "blyck" do
   arch arm: "arm64", intel: "x64"
 
-  version "1.1.18"
-  sha256 arm:   "22df7cce717457784ee21723973313eef426f98aabaafd03ea19a69015b79edc",
-         intel: "6ad21e670c591f16029eba43e27f1dd6a7e920eb816b42c6ecdc53b27d328655"
+  version "1.1.19"
+  sha256 arm:   "95f70e3b629bf2fb82737e3c32f266d047c7f3bdf0a7dc78a4f4f15f3c600a87",
+         intel: "283a24e2c696ede9dc4ea052752e34f9db75741225b6eea35358d562f213081c"
 
   url "https://update.blyck.dev/Blyck-#{version}-#{arch}.dmg"
   name "Blyck"
